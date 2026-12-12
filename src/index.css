@@ -16,7 +16,7 @@ body {
 /* Custom Scrollbars - Sharp Rectangular */
 ::-webkit-scrollbar {
   width: 8px;
-  height: 6px;
+  height: 3px;
 }
 
 ::-webkit-scrollbar-track {
